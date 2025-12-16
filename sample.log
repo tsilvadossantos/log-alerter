@@ -1,0 +1,8 @@
+2024-01-15 10:00:01 INFO Application started successfully
+2024-01-15 10:00:15 ERROR Database connection failed: timeout after 30s
+2024-01-15 10:00:16 WARN Retrying database connection...
+2024-01-15 10:00:20 INFO Database connected
+2024-01-15 10:05:00 ERROR Out of memory error in worker process
+2024-01-15 10:05:01 INFO Restarting worker...
+2024-01-15 10:10:00 WARN Request timeout for /api/heavy-endpoint
+2024-01-15 10:15:00 ERROR Authentication failed for user admin

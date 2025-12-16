@@ -1,0 +1,14 @@
+{
+  "log_files": [
+    "/var/log/system.log",
+    "/var/log/syslog",
+    "sample.log"
+  ],
+  "rules": [
+    {"name": "error", "pattern": "error|exception|fail", "severity": "critical", "message": "Error detected", "max_alerts": 5},
+    {"name": "oom", "pattern": "out of memory|oom", "severity": "critical", "message": "Memory issue", "max_alerts": 3},
+    {"name": "timeout", "pattern": "timeout|timed out", "severity": "warning", "message": "Timeout detected", "max_alerts": 5},
+    {"name": "auth_fail", "pattern": "authentication fail|unauthorized|403", "severity": "warning", "message": "Auth failure", "max_alerts": 10}
+  ],
+  "webhook_url": ""
+}
